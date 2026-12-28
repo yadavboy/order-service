@@ -1,0 +1,21 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      java: corretto21
+    commands:
+      - echo Using Java 21
+      - java -version
+      - mvn -version
+  build:
+    commands:
+      - echo Building Order Service with Spring Boot 3.5.9 and Java 21...
+      - mvn clean verify
+  post_build:
+    commands:
+      - echo Build completed successfully
+artifacts:
+  files:
+    - target/order-service.jar
+  discard-paths: yes
