@@ -14,6 +14,8 @@ public class OrderDao {
         return Stream.of(
                 new Order(101, "Mobile", 1, 30000),
                 new Order(58, "Book", 4, 2000),
+                new Order(100, "Book", 5, 1111),
+                new Order(777, "Book", 7, 7777),
                 new Order(205, "Laptop", 1, 150000),
                 new Order(809, "headset", 1, 1799))
                 .collect(Collectors.toList());
